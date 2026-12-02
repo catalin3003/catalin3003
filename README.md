@@ -19,21 +19,21 @@ I build calm, automated software for ambitious businesses, and the AI engineerin
 ## Last 30 days
 
 <!--START_SECTION:stats-->
-<!--stats-data {"prs":1001,"lines":2195207,"tokens":21232653781,"languages":[{"name":"TypeScript","pct":72.7},{"name":"HTML","pct":11.2},{"name":"JavaScript","pct":6.9},{"name":"PLpgSQL","pct":3.6},{"name":"CSS","pct":2.4},{"name":"Shell","pct":1.7}],"updated":"30 Nov 2026"} -->
+<!--stats-data {"prs":934,"lines":1429636,"tokens":20314040008,"languages":[{"name":"TypeScript","pct":72.7},{"name":"HTML","pct":11.1},{"name":"JavaScript","pct":6.9},{"name":"PLpgSQL","pct":3.5},{"name":"CSS","pct":2.3},{"name":"Shell","pct":1.8}],"updated":"2 Dec 2026"} -->
 <p align="center">
-  <img alt="PRs merged: 1,001" src="https://img.shields.io/badge/PRs_merged-1%2C001-0b5cad?style=for-the-badge">
-  <img alt="Lines changed: 2.2M" src="https://img.shields.io/badge/Lines_changed-2.2M-0b5cad?style=for-the-badge">
-  <img alt="AI tokens: 21.2B" src="https://img.shields.io/badge/AI_tokens-21.2B-0b5cad?style=for-the-badge">
+  <img alt="PRs merged: 934" src="https://img.shields.io/badge/PRs_merged-934-0b5cad?style=for-the-badge">
+  <img alt="Lines changed: 1.4M" src="https://img.shields.io/badge/Lines_changed-1.4M-0b5cad?style=for-the-badge">
+  <img alt="AI tokens: 20.3B" src="https://img.shields.io/badge/AI_tokens-20.3B-0b5cad?style=for-the-badge">
 </p>
 <p align="center">
   <img alt="TypeScript: 72.7%" src="https://img.shields.io/badge/TypeScript-72.7%25-30363d?style=flat-square">
-  <img alt="HTML: 11.2%" src="https://img.shields.io/badge/HTML-11.2%25-30363d?style=flat-square">
+  <img alt="HTML: 11.1%" src="https://img.shields.io/badge/HTML-11.1%25-30363d?style=flat-square">
   <img alt="JavaScript: 6.9%" src="https://img.shields.io/badge/JavaScript-6.9%25-30363d?style=flat-square">
-  <img alt="PLpgSQL: 3.6%" src="https://img.shields.io/badge/PLpgSQL-3.6%25-30363d?style=flat-square">
-  <img alt="CSS: 2.4%" src="https://img.shields.io/badge/CSS-2.4%25-30363d?style=flat-square">
-  <img alt="Shell: 1.7%" src="https://img.shields.io/badge/Shell-1.7%25-30363d?style=flat-square">
+  <img alt="PLpgSQL: 3.5%" src="https://img.shields.io/badge/PLpgSQL-3.5%25-30363d?style=flat-square">
+  <img alt="CSS: 2.3%" src="https://img.shields.io/badge/CSS-2.3%25-30363d?style=flat-square">
+  <img alt="Shell: 1.8%" src="https://img.shields.io/badge/Shell-1.8%25-30363d?style=flat-square">
 </p>
-<p align="center"><sub>Last 30 days, updated 30 Nov 2026 (UK). Totals only, client work excluded.</sub></p>
+<p align="center"><sub>Last 30 days, updated 2 Dec 2026 (UK). Totals only, client work excluded.</sub></p>
 <!--END_SECTION:stats-->
 
 ## What I am building
