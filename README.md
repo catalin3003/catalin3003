@@ -19,9 +19,9 @@ I build calm, automated software for ambitious businesses, and the AI engineerin
 ## Last 30 days
 
 <!--START_SECTION:stats-->
-<!--stats-data {"prs":1144,"lines":1430351,"tokens":36087011457,"languages":[{"name":"TypeScript","pct":72.2},{"name":"HTML","pct":9.7},{"name":"JavaScript","pct":8.5},{"name":"PLpgSQL","pct":3.1},{"name":"Shell","pct":2.9},{"name":"CSS","pct":2}],"updated":"13 Dec 2026"} -->
+<!--stats-data {"prs":1137,"lines":1433918,"tokens":36145792692,"languages":[{"name":"TypeScript","pct":72.2},{"name":"HTML","pct":9.7},{"name":"JavaScript","pct":8.5},{"name":"PLpgSQL","pct":3.1},{"name":"Shell","pct":2.9},{"name":"CSS","pct":2}],"updated":"14 Dec 2026"} -->
 <p align="center">
-  <img alt="PRs merged: 1,144" src="https://img.shields.io/badge/PRs_merged-1%2C144-0b5cad?style=for-the-badge">
+  <img alt="PRs merged: 1,137" src="https://img.shields.io/badge/PRs_merged-1%2C137-0b5cad?style=for-the-badge">
   <img alt="Lines changed: 1.4M" src="https://img.shields.io/badge/Lines_changed-1.4M-0b5cad?style=for-the-badge">
   <img alt="AI tokens: 36.1B" src="https://img.shields.io/badge/AI_tokens-36.1B-0b5cad?style=for-the-badge">
 </p>
@@ -33,7 +33,7 @@ I build calm, automated software for ambitious businesses, and the AI engineerin
   <img alt="Shell: 2.9%" src="https://img.shields.io/badge/Shell-2.9%25-30363d?style=flat-square">
   <img alt="CSS: 2%" src="https://img.shields.io/badge/CSS-2%25-30363d?style=flat-square">
 </p>
-<p align="center"><sub>Last 30 days, updated 13 Dec 2026 (UK). Totals only, client work excluded.</sub></p>
+<p align="center"><sub>Last 30 days, updated 14 Dec 2026 (UK). Totals only, client work excluded.</sub></p>
 <!--END_SECTION:stats-->
 
 ## What I am building
