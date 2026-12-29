@@ -19,21 +19,21 @@ I build calm, automated software for ambitious businesses, and the AI engineerin
 ## Last 30 days
 
 <!--START_SECTION:stats-->
-<!--stats-data {"prs":1816,"lines":1352654,"tokens":63474210945,"languages":[{"name":"TypeScript","pct":48},{"name":"Rust","pct":24.5},{"name":"MDX","pct":10.7},{"name":"JavaScript","pct":7},{"name":"HTML","pct":3.9},{"name":"Shell","pct":2.2}],"updated":"28 Dec 2026"} -->
+<!--stats-data {"prs":1804,"lines":1284931,"tokens":64006206883,"languages":[{"name":"TypeScript","pct":48},{"name":"Rust","pct":24.4},{"name":"MDX","pct":10.6},{"name":"JavaScript","pct":7.1},{"name":"HTML","pct":3.9},{"name":"Shell","pct":2.3}],"updated":"29 Dec 2026"} -->
 <p align="center">
-  <img alt="PRs merged: 1,816" src="https://img.shields.io/badge/PRs_merged-1%2C816-0b5cad?style=for-the-badge">
-  <img alt="Lines changed: 1.4M" src="https://img.shields.io/badge/Lines_changed-1.4M-0b5cad?style=for-the-badge">
-  <img alt="AI tokens: 63.5B" src="https://img.shields.io/badge/AI_tokens-63.5B-0b5cad?style=for-the-badge">
+  <img alt="PRs merged: 1,804" src="https://img.shields.io/badge/PRs_merged-1%2C804-0b5cad?style=for-the-badge">
+  <img alt="Lines changed: 1.3M" src="https://img.shields.io/badge/Lines_changed-1.3M-0b5cad?style=for-the-badge">
+  <img alt="AI tokens: 64B" src="https://img.shields.io/badge/AI_tokens-64B-0b5cad?style=for-the-badge">
 </p>
 <p align="center">
   <img alt="TypeScript: 48%" src="https://img.shields.io/badge/TypeScript-48%25-30363d?style=flat-square">
-  <img alt="Rust: 24.5%" src="https://img.shields.io/badge/Rust-24.5%25-30363d?style=flat-square">
-  <img alt="MDX: 10.7%" src="https://img.shields.io/badge/MDX-10.7%25-30363d?style=flat-square">
-  <img alt="JavaScript: 7%" src="https://img.shields.io/badge/JavaScript-7%25-30363d?style=flat-square">
+  <img alt="Rust: 24.4%" src="https://img.shields.io/badge/Rust-24.4%25-30363d?style=flat-square">
+  <img alt="MDX: 10.6%" src="https://img.shields.io/badge/MDX-10.6%25-30363d?style=flat-square">
+  <img alt="JavaScript: 7.1%" src="https://img.shields.io/badge/JavaScript-7.1%25-30363d?style=flat-square">
   <img alt="HTML: 3.9%" src="https://img.shields.io/badge/HTML-3.9%25-30363d?style=flat-square">
-  <img alt="Shell: 2.2%" src="https://img.shields.io/badge/Shell-2.2%25-30363d?style=flat-square">
+  <img alt="Shell: 2.3%" src="https://img.shields.io/badge/Shell-2.3%25-30363d?style=flat-square">
 </p>
-<p align="center"><sub>Last 30 days, updated 28 Dec 2026 (UK). Totals only, client work excluded.</sub></p>
+<p align="center"><sub>Last 30 days, updated 29 Dec 2026 (UK). Totals only, client work excluded.</sub></p>
 <!--END_SECTION:stats-->
 
 ## What I am building
